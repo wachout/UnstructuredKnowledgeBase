@@ -1,0 +1,16 @@
+flask>=3.0
+python-dotenv>=1.0
+elasticsearch>=8.0
+pymilvus>=2.4
+neo4j>=5.0
+redis>=5.0
+openai>=1.0
+unstructured>=0.15
+unstructured[pdf]
+pandas>=2.0
+openpyxl>=3.1
+python-docx>=1.0
+Pillow>=10.0
+requests>=2.31
+lightrag-hku>=1.0
+tiktoken>=0.7
